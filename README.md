@@ -4,7 +4,7 @@ Proyecto final de Desarrollo de Aplicaciones Web (UNCP).
 
 ## Integrantes
 - Persona 1: Gabriel Salazar Rojas (backend)
-- Persona 2: COMPLETAR_NOMBRE (frontend)
+- Persona 2: Jefferson Sanchez Cueva (frontend)
 
 ## Ejecución
 
